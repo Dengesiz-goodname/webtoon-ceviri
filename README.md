@@ -49,6 +49,18 @@ Adres kabul edilmezse eksik kopyalanmadığına ve internetin açık olduğuna b
 
 Sitesi listede yoksa **Site** sekmesinde siteyi aç, bölüme gir ve **Bu bölümü çevir**'e bas.
 
+**Türkçe tanıtımlar:** Kaynaklar'da açtığın serinin konusu Türkçe gösterilir. Her tanıtım bir kez çevrilir ve günlük ücretsiz Gemini hakkından bir istek harcar.
+
+## 5. Yeni bölümleri takip et
+
+1. **Kaynaklar**'da seriyi aç ve kalbe bas. Seri kitaplığına eklenir.
+2. Yeni bölümleri **Yeniler** sekmesinde gününe göre sıralanır.
+3. Okumak istediğin bölümde **Çevir**'e bas.
+
+**Yeniler** sekmesinin üstündeki sayı, henüz görmediğin yeni bölümleri gösterir. Sekmeye bakınca silinir.
+
+Yeni bölümler yalnızca Kaynaklar'dan eklediğin serilerde aranır. **Site** sekmesinden çevirdiğin seriler burada çıkmaz.
+
 ## Sorun çıkarsa
 
 | Sorun | Çözüm |
