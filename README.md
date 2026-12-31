@@ -1,6 +1,6 @@
 # Webtoon Çeviri
 
-Webtoon bölümlerini telefonda Türkçeye çevirip okutan Android uygulaması. Bölümü telefon indirir, balonlardaki yazıyı okur, Google Gemini ile çevirir ve balonların içine yazar. Bilgisayar gerekmez. Android 10 ve üstünde çalışır.
+Webtoon bölümlerini telefonda Türkçeye çevirip okutan Android uygulaması. Bölümü telefon indirir, balonlardaki yazıyı okur, Google Gemini ile çevirir ve balonların içine yazar. Bilgisayar gerekmez. Android 10 ve üstünü kullanan 64 bit telefonlarda çalışır.
 
 Çevirirken internet gerekir, okurken gerekmez.
 
@@ -55,6 +55,7 @@ Sitesi listede yoksa **Site** sekmesinde siteyi aç, bölüme gir ve **Bu bölü
 | --- | --- |
 | "Bu sayfada bölüm görseli bulunamadı" | Bölümün kendi sayfasında mısın? Sayfa yavaş yükleniyorsa biraz kaydırıp tekrar bas. Görselleri korumalı çizen siteler desteklenmez. |
 | "Site robot olmadığını görmek istiyor" | **Siteyi aç**'a bas, kontrolü geç, geri dönüp **Tekrar dene**'ye bas. |
+| Telefon uygulamanın uyumlu olmadığını söylüyor, kurulmuyor | Telefonun Android 10'dan eski ya da 32 bit olabilir. Bazı uygun fiyatlı telefonlar Android 10 ve üstünde de 32 bittir; uygulama bunlara kurulmaz. |
 | Uygulama kapanınca çeviri duruyor | vivo, Xiaomi, Oppo gibi telefonlar arka plandaki işi durdurabilir. Uygulamayı yeniden açınca kaldığı yerden sürer. |
 | "Bugünkü ücretsiz çeviri hakkı doldu" | Yarın tekrar dene ya da **Ayarlar**'dan öteki modeli seç. |
 
