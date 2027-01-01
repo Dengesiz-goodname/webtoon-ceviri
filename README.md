@@ -4,13 +4,13 @@ Webtoon bölümlerini telefonda Türkçeye çevirip okutan Android uygulaması. 
 
 Çevirirken internet gerekir, okurken gerekmez. Bölümleri çevirmeden, sitedeki diliyle de okuyabilirsin.
 
-**[Son sürümü indir](https://github.com/Dengesiz-goodname/webtoon-ceviri/releases/latest/download/webtoon-ceviri.apk)** · [Bu sürümde neler var](https://github.com/Dengesiz-goodname/webtoon-ceviri/releases/latest)
+**[Son sürümü indir](https://github.com/Dengesiz-goodname/webtoon-ceviri/releases/latest/download/miavtoon.apk)** · [Bu sürümde neler var](https://github.com/Dengesiz-goodname/webtoon-ceviri/releases/latest)
 
 ## 1. Uygulamayı kur ya da güncelle
 
 **İlk kez kuruyorsan**
 
-1. Telefonda şu bağlantıya dokun: **[webtoon-ceviri.apk indir](https://github.com/Dengesiz-goodname/webtoon-ceviri/releases/latest/download/webtoon-ceviri.apk)**
+1. Telefonda şu bağlantıya dokun: **[miavtoon.apk indir](https://github.com/Dengesiz-goodname/webtoon-ceviri/releases/latest/download/miavtoon.apk)**
 2. Dosyayı aç ve **Yükle**'ye bas. Uygulama mağazada olmadığı için telefon önce uyarır, bu kaynaktan yüklemeye izin ver.
 3. Uygulamayı aç. Üç adımlık rehber çıkar: siteni ekler, çeviri anahtarını alır, ilk bölümünü çevirirsin.
 
