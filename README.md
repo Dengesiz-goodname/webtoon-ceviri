@@ -12,6 +12,9 @@ Webtoon bölümlerini telefonda Türkçeye çevirip okutan Android uygulaması. 
 
 1. Telefonda şu bağlantıya dokun: **[webtoon-ceviri.apk indir](https://github.com/Dengesiz-goodname/webtoon-ceviri/releases/latest/download/webtoon-ceviri.apk)**
 2. Dosyayı aç ve **Yükle**'ye bas. Uygulama mağazada olmadığı için telefon önce uyarır, bu kaynaktan yüklemeye izin ver.
+3. Uygulamayı aç. Üç adımlık rehber çıkar: siteni ekler, çeviri anahtarını alır, ilk bölümünü çevirirsin.
+
+Aşağıdaki 2, 3 ve 4. bölümler rehberdeki adımların ayrıntısıdır. Rehberi sonradan **Daha fazla → Nasıl kullanılır?**'dan açabilirsin.
 
 **Uygulama zaten varsa**
 
@@ -19,40 +22,30 @@ Webtoon bölümlerini telefonda Türkçeye çevirip okutan Android uygulaması. 
 2. Dosyayı aç. Telefon "Bu uygulamayı güncellemek istiyor musunuz?" diye sorar, **Güncelle**'ye bas.
 3. Kitaplığın, bölümlerin ve ayarların durur. Kurulu sürüm **Daha fazla → Ayarlar**'ın altında yazar.
 
-## 2. Ücretsiz çeviri anahtarını al
+## 2. Okuduğun siteyi ekle
+
+1. Rehberin ilk adımında **Site listesini getir**'e bas. Rehber kapalıysa aynı düğme **Gözat** sekmesindedir.
+2. **Site ara** kutusuna okuduğun sitenin adını yaz (örneğin MangaDex ya da Webtoons.com).
+3. Sitenin yanındaki **Ekle**'ye bas, çıkan soruyu da **Ekle** ile onayla.
+
+Liste gelmezse internetin açık olduğuna bakıp yeniden bas. Eklediğin siteler **Gözat → Eklenen siteler**'de durur, başkasını **Gözat → Site ekle**'den eklersin.
+
+## 3. Ücretsiz çeviri anahtarını al
 
 Çeviriyi Google Gemini yapar. Herkes **kendi** anahtarını alır: ücretsizdir, kart gerekmez, bir kez yapılır. Yalnızca orijinalini okuyacaksan bu adımı atla.
 
-1. Uygulamayı ilk açtığında **Kitaplık**'ta çıkan **Ücretsiz anahtar al**'a bas (aynı düğme **Daha fazla → Ayarlar → Çeviri**'de de var). Tarayıcıda [Google AI Studio](https://aistudio.google.com/apikey) açılır.
+1. Rehberin ikinci adımında **Ücretsiz anahtar al**'a bas (aynı düğme **Daha fazla → Ayarlar → Çeviri**'de de var). Tarayıcıda [Google AI Studio](https://aistudio.google.com/apikey) açılır.
 2. Google hesabınla giriş yap, çıkarsa kullanım koşullarını kabul et. Google bazı hesaplardan ek doğrulama ister.
 3. **Create API key** (API anahtarı oluştur) düğmesine bas. Proje sorarsa yeni bir proje oluştur.
 4. Oluşan uzun yazıyı **kopyala**.
 5. Uygulamaya dön, **Anahtarı buraya yapıştır** kutusuna yapıştır ve **Kaydet**'e bas.
-6. **Çeviri anahtarı kayıtlı** yazınca tamamdır. Hata verirse bir dakika bekleyip yeniden dene: yeni anahtar hemen etkinleşmeyebilir.
+6. Anahtar kabul edilince rehber son adıma geçer, **Ayarlar**'da **Çeviri anahtarı kayıtlı** yazar. Hata verirse bir dakika bekleyip yeniden dene: yeni anahtar hemen etkinleşmeyebilir.
 
 Anahtarını kimseyle paylaşma: başkası kullanırsa senin günlük ücretsiz hakkın harcanır.
 
-## 3. Gözat'a Keiyoushi'yi ekle
-
-Siteler uygulamayla gelmez. Keiyoushi, Mihon'un da kullandığı uzantı deposudur; adresini bir kez girince siteleri listeden eklersin.
-
-1. Alttaki **Gözat** sekmesini aç.
-2. Şu adresi kopyala ve **Depo adresi** kutusuna yapıştır:
-
-   ```
-   https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb
-   ```
-
-3. **Depoyu ekle**'ye bas ve site listesinin gelmesini bekle.
-4. **Site ekle** bölümünde **Site ara** kutusuna okuduğun sitenin adını yaz (örneğin MangaDex ya da Webtoons.com).
-5. Sitenin yanındaki **Ekle**'ye bas, çıkan soruyu da **Ekle** ile onayla.
-6. Site artık **Eklenen siteler**'de. İstediğin kadar site ekleyebilirsin.
-
-Adres kabul edilmezse eksik kopyalanmadığına ve internetin açık olduğuna bak. Yanlış depo eklediysen **Site ekle** listesinin en altındaki **Depoyu değiştir**'e bas.
-
 ## 4. Bölüm çevir ve oku
 
-1. **Gözat → Eklenen siteler**'den siteyi aç, seriyi ara ve seç.
+1. Rehberin son adımında **Serilere bak**'a bas ya da **Gözat → Eklenen siteler**'den siteyi aç. Seriyi ara ve seç.
 2. Bölümleri işaretle, **Çevir**'e bas. Ne durumda olduğu **Daha fazla → İşlemler**'de görünür.
 3. Biten bölüm **Kitaplık**'ta durur, internetsiz okunur.
 
@@ -98,5 +91,5 @@ Uygulama yeni bölümlere açılınca ve arka planda birkaç saatte bir bakar. H
 
 - Yazıyı telefondaki Google ML Kit okur. Görseller telefondan çıkmaz; yalnızca okunan metin ve açtığın serilerin adı ve tanıtımı Gemini'ye gider. ML Kit Google'a kullanım istatistiği yollar.
 - Serinin tanıtımı da Türkçe gösterilir; her tanıtım bir kez çevrilir ve günlük haktan bir istek harcar.
-- Uzantılar başkalarının yazdığı programlardır ve uygulamanın içinde çalışır; yalnızca güvendiğin deponun adresini ekle. 18+ uzantılar listede görünmez.
+- Site listesi, Keiyoushi adlı uzantı deposundan gelir. Uzantılar başkalarının yazdığı programlardır ve uygulamanın içinde çalışır; başka bir depo gireceksen yalnızca güvendiğini gir. 18+ uzantılar listede görünmez.
 - Kişisel okuma içindir. Çevirdiğin bölümleri yayımlama; sevdiğin serileri resmî sitelerinden destekle.
