@@ -1,4 +1,4 @@
-# Webtoon Çeviri
+# Miavtoon
 
 Webtoon bölümlerini telefonda Türkçeye çevirip okutan Android uygulaması. Bölümü telefon indirir, balonlardaki yazıyı okur, Google Gemini ile çevirir ve balonların içine yazar. Bilgisayar gerekmez. Android 10 ve üstünü kullanan 64 bit telefonlarda çalışır.
 
@@ -21,6 +21,8 @@ Aşağıdaki 2, 3 ve 4. bölümler rehberdeki adımların ayrıntısıdır. Rehb
 1. Eski uygulamayı **silme**. Aynı bağlantı hep son sürümü verir, yeni dosyayı indir.
 2. Dosyayı aç. Telefon "Bu uygulamayı güncellemek istiyor musunuz?" diye sorar, **Güncelle**'ye bas.
 3. Kitaplığın, bölümlerin ve ayarların durur. Kurulu sürüm **Daha fazla → Ayarlar**'ın altında yazar.
+
+Eski adı Webtoon Çeviri'ydi. 2.21 ile adı **Miavtoon** oldu, simgesi de dolunayın önünde oturan kediye dönüştü; aynı uygulamadır.
 
 ## 2. Okuduğun siteyi ekle
 
@@ -76,7 +78,7 @@ Uygulama yeni bölümlere açılınca ve arka planda birkaç saatte bir bakar. H
 
 | Sorun | Çözüm |
 | --- | --- |
-| Telefonda iki Webtoon Çeviri görünüyor | Çoğu zaman tek uygulamadır: telefonlar son kullandığını ya da önerdiğini ayrı bir satırda bir kez daha gösterir. Telefonun **Ayarlar → Uygulamalar** listesine bak, orada bir taneyse sorun yok. Orada da iki taneyse biri telefonun uygulama klonu olabilir. Kitaplığının hangisinde olduğuna bakmadan silme. |
+| Telefonda iki Miavtoon görünüyor | Çoğu zaman tek uygulamadır: telefonlar son kullandığını ya da önerdiğini ayrı bir satırda bir kez daha gösterir. Telefonun **Ayarlar → Uygulamalar** listesine bak, orada bir taneyse sorun yok. Orada da iki taneyse biri telefonun uygulama klonu olabilir. Kitaplığının hangisinde olduğuna bakmadan silme. |
 | Telefon uygulamanın uyumlu olmadığını söylüyor, kurulmuyor | Telefon Android 10'dan eski ya da 32 bit olabilir. Bazı uygun fiyatlı telefonlar yeni Android'de de 32 bittir; uygulama bunlara kurulmaz. |
 | "Bu sayfada bölüm görseli bulunamadı" | Bölümün kendi sayfasında mısın? Sayfa yavaş yükleniyorsa biraz kaydırıp tekrar bas. Görselleri korumalı çizen siteler desteklenmez. |
 | "Site robot olmadığını görmek istiyor" | Kontrol ekranın altında küçük bir pencerede açılır; çoğu zaman kendiliğinden geçer, kutu çıkarsa dokun. Pencere açılmadıysa **Siteyi aç**'a bas. İznin ne kadar süreceğini site belirler. |
