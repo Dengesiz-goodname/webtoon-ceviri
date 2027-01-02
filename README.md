@@ -18,9 +18,14 @@ Aşağıdaki 2, 3 ve 4. bölümler rehberdeki adımların ayrıntısıdır. Rehb
 
 **Uygulama zaten varsa**
 
-1. Eski uygulamayı **silme**. Aynı bağlantı hep son sürümü verir, yeni dosyayı indir.
-2. Dosyayı aç. Telefon "Bu uygulamayı güncellemek istiyor musunuz?" diye sorar, **Güncelle**'ye bas.
-3. Kitaplığın, bölümlerin ve ayarların durur. Kurulu sürüm **Daha fazla → Ayarlar**'ın altında yazar.
+Yeni sürüm çıkınca uygulama bildirim gönderir, **Kitaplık**'ın başında da yazar. Bildirime ya da **Güncelle**'ye dokun: dosyayı uygulama indirir. Telefon "Bu uygulamayı güncellemek istiyor musunuz?" diye sorunca yine **Güncelle**'ye bas. İlk seferde telefon Miavtoon için yükleme izni ister.
+
+Uygulaman 2.22 ya da daha eskiyse bunu yapamaz, bir kez elle güncelle:
+
+1. Eski uygulamayı **silme**. Yukarıdaki bağlantı hep son sürümü verir, yeni dosyayı indir.
+2. Dosyayı aç ve **Güncelle**'ye bas.
+
+İki durumda da kitaplığın, bölümlerin ve ayarların durur. Kurulu sürüm **Daha fazla → Ayarlar**'ın altında yazar.
 
 Eski adı Webtoon Çeviri'ydi. 2.21 ile adı **Miavtoon** oldu, simgesi de dolunayın önünde oturan kediye dönüştü; aynı uygulamadır.
 
@@ -91,7 +96,8 @@ Uygulama yeni bölümlere açılınca ve arka planda birkaç saatte bir bakar. H
 
 ## Bilmen gerekenler
 
-- Yazıyı telefondaki Google ML Kit okur. Görseller telefondan çıkmaz; yalnızca okunan metin ve açtığın serilerin adı ve tanıtımı Gemini'ye gider. ML Kit Google'a kullanım istatistiği yollar.
+- Yazıyı telefondaki Google ML Kit okur. Gemini'ye balonlardan okunan metin, iyi okunamayan balonların küçük resmi ve açtığın serilerin adı ve tanıtımı gider; sayfaların kendisi telefondan çıkmaz. ML Kit Google'a kullanım istatistiği yollar.
+- Uygulama günde birkaç kez bu sayfaya yeni sürüm var mı diye bakar; senin hakkında bilgi göndermez.
 - Serinin tanıtımı da Türkçe gösterilir; her tanıtım bir kez çevrilir ve günlük haktan bir istek harcar.
 - Site listesi, Keiyoushi adlı uzantı deposundan gelir. Uzantılar başkalarının yazdığı programlardır ve uygulamanın içinde çalışır; başka bir depo gireceksen yalnızca güvendiğini gir. 18+ uzantılar listede görünmez.
 - Kişisel okuma içindir. Çevirdiğin bölümleri yayımlama; sevdiğin serileri resmî sitelerinden destekle.
